@@ -1,0 +1,6 @@
+{
+  "name": "HealthSync",
+  "description": "AI-powered personal health tracking companion for fitness, sleep, nutrition, vitals, and personalized wellness insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

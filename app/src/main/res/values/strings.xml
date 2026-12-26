@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">HealthSync</string>
+    <string name="tagline">Your AI Personal Health Companion</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_activity">Activity</string>
+    <string name="nav_health">Health</string>
+    <string name="nav_ai">AI Assistant</string>
+    <string name="nav_profile">Profile</string>
+    <string name="ai_firebase_notice">Sample preview — connect Firebase AI Logic to enable live Gemini responses.</string>
+    <string name="ai_medical_disclaimer">Educational guidance only. Not a medical diagnosis or substitute for professional care.</string>
+    <string name="local_storage_notice">Stored locally on this device (cloud sync requires Firebase).</string>
+</resources>
